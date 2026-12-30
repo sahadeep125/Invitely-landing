@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invitely: wedding invitation videos and cards</title>
+<meta name="description" content="Make wedding invitation videos and cards your guests can open, on your phone. Try all 30 interactive cards here.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Invitely">
+<meta property="og:title" content="Invitely: wedding invitation videos and cards">
+<meta property="og:description" content="Make wedding invitation videos and cards your guests can open, on your phone. Try all 30 interactive cards here.">
+<meta property="og:image" content="assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1C362F">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="apple-touch-icon" href="assets/img/icon.png">
+<link rel="preload" href="assets/fonts/playfair-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><img src="assets/img/icon.png" alt="" width="34" height="34">Invitely</a>
+<nav aria-label="Main"><a href="index.html#cards">Cards</a><a class="wide" href="index.html#videos">Videos</a><a class="wide" href="index.html#plans">Free and Pro</a><a href="support.html">Support</a></nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div><h1>Send an invitation they’ll want to open.</h1>
+<p>Invitely is a phone app for making wedding invitation videos and cards. Add your names, dates and photos, then share on WhatsApp or anywhere else.</p>
+<div class="act"><a class="btn light" href="#names">Try it with your names</a><div data-stores><p class="soon">Coming soon to the App Store and Google Play.</p></div></div></div>
+<button class="poster" type="button" data-card="palace-doors" data-name="Rajwada Doors"><span class="leaf"><img src="assets/covers/palace-doors.webp" width="480" height="640" alt="Rajwada Doors, a card with painted palace doors" fetchpriority="high"><span class="cue">Open this card</span></span></button>
+</div></section>
+
+<section class="names" id="names"><div class="wrap">
+<div><h2>See your names on a real card</h2><p class="lede">Type two names and your date. The card opens just as your guest would see it, with the countdown running to your day.</p>
+<p class="lede">In the app you also add your families, functions, photos, venue and the number guests call to reply.</p></div>
+<form id="names-form"><div class="two"><label class="f">Bride<input name="bride" value="Ishita" maxlength="24" required autocomplete="off"></label><label class="f">Groom<input name="groom" value="Vihaan" maxlength="24" required autocomplete="off"></label></div>
+<label class="f" style="margin-top:16px">Wedding date<input type="date" name="date" value="2027-02-20" required></label>
+<fieldset><legend>Card design</legend><div class="pick"><label><input type="radio" name="design" value="shubho-bibaho" data-name="Shubho Bibaho Alpona" checked><img src="assets/covers/shubho-bibaho.webp" alt="" width="480" height="640" loading="lazy">Shubho Bibaho Alpona</label><label><input type="radio" name="design" value="palace-doors" data-name="Rajwada Doors"><img src="assets/covers/palace-doors.webp" alt="" width="480" height="640" loading="lazy">Rajwada Doors</label><label><input type="radio" name="design" value="kasavu-backwaters" data-name="Kasavu Backwaters"><img src="assets/covers/kasavu-backwaters.webp" alt="" width="480" height="640" loading="lazy">Kasavu Backwaters</label><label><input type="radio" name="design" value="starry-nikah" data-name="Starlit Nikah"><img src="assets/covers/starry-nikah.webp" alt="" width="480" height="640" loading="lazy">Starlit Nikah</label></div></fieldset>
+<button class="btn" type="submit">Open my card</button>
+<p class="hint">The names stay in this browser. The venue, functions and photos are samples.</p></form>
+</div></section>
+
+<section class="gallery" id="cards"><div class="wrap">
+<h2>30 wedding cards, each with its own way in</h2><p class="lede">Doors swing, bells ring, scrolls unroll. Tap any card to open it. All 30 are free in the app.</p>
+<div class="tabs" role="group" aria-label="Filter cards by tradition" hidden><button type="button" data-group="all" aria-pressed="true">All</button><button type="button" data-group="North Indian" aria-pressed="false">North Indian</button><button type="button" data-group="Bengali" aria-pressed="false">Bengali</button><button type="button" data-group="Muslim" aria-pressed="false">Muslim</button><button type="button" data-group="Kerala" aria-pressed="false">Kerala</button><button type="button" data-group="Punjabi" aria-pressed="false">Punjabi</button><button type="button" data-group="South Indian" aria-pressed="false">South Indian</button><button type="button" data-group="Christian" aria-pressed="false">Christian</button><button type="button" data-group="Marathi" aria-pressed="false">Marathi</button><button type="button" data-group="Destination" aria-pressed="false">Destination</button><button type="button" data-group="Modern" aria-pressed="false">Modern</button><button type="button" data-group="Garden" aria-pressed="false">Garden</button><button type="button" data-group="Traditional" aria-pressed="false">Traditional</button><button type="button" data-group="Gujarati" aria-pressed="false">Gujarati</button><button type="button" data-group="Kashmiri" aria-pressed="false">Kashmiri</button><button type="button" data-group="Assamese" aria-pressed="false">Assamese</button></div>
+<p id="shown" class="hint" role="status" style="margin:0 0 20px"></p>
+<ul class="grid"><li data-group="North Indian"><button type="button" data-card="palace-doors" data-name="Rajwada Doors"><img src="assets/covers/palace-doors.webp" alt="" width="480" height="640" loading="lazy"><b>Rajwada Doors</b><small>Carved palace doors swing open into a sunlit courtyard</small></button></li>
+<li data-group="Bengali"><button type="button" data-card="shubho-bibaho" data-name="Shubho Bibaho Alpona"><img src="assets/covers/shubho-bibaho.webp" alt="" width="480" height="640" loading="lazy"><b>Shubho Bibaho Alpona</b><small>Tap the alpona: it draws itself, the shankha sounds and the petals bloom open</small></button></li>
+<li data-group="Muslim"><button type="button" data-card="starry-nikah" data-name="Starlit Nikah"><img src="assets/covers/starry-nikah.webp" alt="" width="480" height="640" loading="lazy"><b>Starlit Nikah</b><small>Light the lantern and watch the stars spell your initials</small></button></li>
+<li data-group="Kerala"><button type="button" data-card="kasavu-backwaters" data-name="Kasavu Backwaters"><img src="assets/covers/kasavu-backwaters.webp" alt="" width="480" height="640" loading="lazy"><b>Kasavu Backwaters</b><small>Sail a houseboat across Kerala&#x27;s dawn backwaters</small></button></li>
+<li data-group="Punjabi"><button type="button" data-card="phulkari-dhol" data-name="Phulkari Dhol"><img src="assets/covers/phulkari-dhol.webp" alt="" width="480" height="640" loading="lazy"><b>Phulkari Dhol</b><small>Tap the dhol, a phulkari dupatta flies open</small></button></li>
+<li data-group="South Indian"><button type="button" data-card="temple-kolam" data-name="Kalyanam Kolam"><img src="assets/covers/temple-kolam.webp" alt="" width="480" height="640" loading="lazy"><b>Kalyanam Kolam</b><small>Ring the temple bell, watch the kolam draw itself</small></button></li>
+<li data-group="Christian"><button type="button" data-card="white-chapel" data-name="White Chapel"><img src="assets/covers/white-chapel.webp" alt="" width="480" height="640" loading="lazy"><b>White Chapel</b><small>Ring the chapel bell and the doors swing open</small></button></li>
+<li data-group="Marathi"><button type="button" data-card="paithani-mundavalya" data-name="Paithani Peacock"><img src="assets/covers/paithani-mundavalya.webp" alt="" width="480" height="640" loading="lazy"><b>Paithani Peacock</b><small>Part the pearl mundavalya to open a Paithani silk invitation</small></button></li>
+<li data-group="North Indian"><button type="button" data-card="royal-book" data-name="Royal Storybook"><img src="assets/covers/royal-book.webp" alt="" width="480" height="640" loading="lazy"><b>Royal Storybook</b><small>A velvet maroon book that opens in 3D</small></button></li>
+<li data-group="Destination"><button type="button" data-card="boarding-pass" data-name="Flight to Forever"><img src="assets/covers/boarding-pass.webp" alt="" width="480" height="640" loading="lazy"><b>Flight to Forever</b><small>A wedding passport that opens into a boarding pass</small></button></li>
+<li data-group="North Indian"><button type="button" data-card="royal-scroll" data-name="Shahi Farmaan"><img src="assets/covers/royal-scroll.webp" alt="" width="480" height="640" loading="lazy"><b>Shahi Farmaan</b><small>A royal Mughal scroll your guests unroll by its tassel</small></button></li>
+<li data-group="North Indian"><button type="button" data-card="marigold-envelope" data-name="Genda Phool Envelope"><img src="assets/covers/marigold-envelope.webp" alt="" width="480" height="640" loading="lazy"><b>Genda Phool Envelope</b><small>A marigold envelope whose wax seal cracks open</small></button></li>
+<li data-group="Modern"><button type="button" data-card="pastel-modern" data-name="Soft Pastel"><img src="assets/covers/pastel-modern.webp" alt="" width="480" height="640" loading="lazy"><b>Soft Pastel</b><small>A frosted-glass card that flips open over drifting pastel light</small></button></li>
+<li data-group="Garden"><button type="button" data-card="watercolor-garden" data-name="Watercolour Garden"><img src="assets/covers/watercolor-garden.webp" alt="" width="480" height="640" loading="lazy"><b>Watercolour Garden</b><small>Hold the wreath and watch it bloom</small></button></li>
+<li data-group="Modern"><button type="button" data-card="cinematic-story" data-name="Cinematic Love Story"><img src="assets/covers/cinematic-story.webp" alt="" width="480" height="640" loading="lazy"><b>Cinematic Love Story</b><small>Press play: a 3-2-1 film leader rolls into your love story</small></button></li>
+<li data-group="Bengali"><button type="button" data-card="shubho-drishti" data-name="Shubho Drishti"><img src="assets/covers/shubho-drishti.webp" alt="" width="480" height="640" loading="lazy"><b>Shubho Drishti</b><small>Slide the two paan leaves apart for the first glance</small></button></li>
+<li data-group="Bengali"><button type="button" data-card="sola-mukut" data-name="Sola Mukut"><img src="assets/covers/sola-mukut.webp" alt="" width="480" height="640" loading="lazy"><b>Sola Mukut</b><small>Tap the white sola mukut: its paper-lace layers unfold one by one</small></button></li>
+<li data-group="Bengali"><button type="button" data-card="patachitra-scroll" data-name="Patachitra Story"><img src="assets/covers/patachitra-scroll.webp" alt="" width="480" height="640" loading="lazy"><b>Patachitra Story</b><small>Untie the red thread and unroll a hand-painted Bengal folk scroll</small></button></li>
+<li data-group="Bengali"><button type="button" data-card="terracotta-tiles" data-name="Terracotta Tales"><img src="assets/covers/terracotta-tiles.webp" alt="" width="480" height="640" loading="lazy"><b>Terracotta Tales</b><small>Tap the carved temple tiles: they flip in a glowing wave and the clay wall opens</small></button></li>
+<li data-group="Bengali"><button type="button" data-card="shankha-pola" data-name="Shankha Pola"><img src="assets/covers/shankha-pola.webp" alt="" width="480" height="640" loading="lazy"><b>Shankha Pola</b><small>Turn the bride&#x27;s conch and coral bangles to reveal your invitation</small></button></li>
+<li data-group="North Indian"><button type="button" data-card="sindoor-daan" data-name="Sindoor Rekha"><img src="assets/covers/sindoor-daan.webp" alt="" width="480" height="640" loading="lazy"><b>Sindoor Rekha</b><small>Draw the sindoor line and the card parts open</small></button></li>
+<li data-group="Traditional"><button type="button" data-card="lasercut-mandala" data-name="Laser-cut Mandala"><img src="assets/covers/lasercut-mandala.webp" alt="" width="480" height="640" loading="lazy"><b>Laser-cut Mandala</b><small>Royal blue and gold paper layers that peel away in 3D</small></button></li>
+<li data-group="Bengali"><button type="button" data-card="kantha-stitch" data-name="Kantha Threads"><img src="assets/covers/kantha-stitch.webp" alt="" width="480" height="640" loading="lazy"><b>Kantha Threads</b><small>A needle sews your initials on soft Bengal cloth</small></button></li>
+<li data-group="Bengali"><button type="button" data-card="putul-biye" data-name="Putul Biye"><img src="assets/covers/putul-biye.webp" alt="" width="480" height="640" loading="lazy"><b>Putul Biye</b><small>Tap the palki: the bearers bounce it across, the chibi bride waves and the groom hops in</small></button></li>
+<li data-group="Bengali"><button type="button" data-card="rajbari-window" data-name="Rajbari Nights"><img src="assets/covers/rajbari-window.webp" alt="" width="480" height="640" loading="lazy"><b>Rajbari Nights</b><small>Open the green shutters of an old Kolkata mansion</small></button></li>
+<li data-group="Gujarati"><button type="button" data-card="bandhani-garba" data-name="Bandhani Garba"><img src="assets/covers/bandhani-garba.webp" alt="" width="480" height="640" loading="lazy"><b>Bandhani Garba</b><small>Spin the dandiya, open a Gujarati wedding in bandhani and mirror-work</small></button></li>
+<li data-group="Kashmiri"><button type="button" data-card="chinar-papiermache" data-name="Chinar &amp; Shikara"><img src="assets/covers/chinar-papiermache.webp" alt="" width="480" height="640" loading="lazy"><b>Chinar &amp; Shikara</b><small>A hand-painted Kashmiri papier-mâché box that opens onto the lake</small></button></li>
+<li data-group="Assamese"><button type="button" data-card="gamosa-japi" data-name="Gamosa &amp; Japi"><img src="assets/covers/gamosa-japi.webp" alt="" width="480" height="640" loading="lazy"><b>Gamosa &amp; Japi</b><small>Spin the japi, unfold the gamosa</small></button></li>
+<li data-group="Modern"><button type="button" data-card="wedding-times" data-name="The Wedding Times"><img src="assets/covers/wedding-times.webp" alt="" width="480" height="640" loading="lazy"><b>The Wedding Times</b><small>A vintage front page that unfolds and spins in with the big news</small></button></li>
+<li data-group="Modern"><button type="button" data-card="love-chat" data-name="Love in Messages"><img src="assets/covers/love-chat.webp" alt="" width="480" height="640" loading="lazy"><b>Love in Messages</b><small>Your love story, told as a phone chat</small></button></li>
+</ul>
+<div class="more" hidden><button class="btn line" type="button">Show all 30 cards</button></div>
+<noscript><p class="lede">Turn on JavaScript to open the cards here.</p></noscript>
+</div></section>
+
+<section class="films" id="videos"><div class="wrap">
+<h2>Or send a video made for the phone screen</h2><p class="lede">Eight animated designs, filled with your own details and photos and saved as a video file. Play the first few seconds of three.</p>
+<div class="reel"><figure><video controls playsinline preload="none" poster="assets/video/shubho-bibaho.webp" width="540" height="960" aria-label="Shubho Bibaho, video sample without sound"><source src="assets/video/shubho-bibaho.mp4" type="video/mp4"></video><figcaption><b>Shubho Bibaho</b>A Bengali wedding, in Bengali. Free.</figcaption></figure><figure><video controls playsinline preload="none" poster="assets/video/royal-palace.webp" width="540" height="960" aria-label="Royal Palace, video sample without sound"><source src="assets/video/royal-palace.mp4" type="video/mp4"></video><figcaption><b>Royal Palace</b>Velvet curtains and a hill fort. Pro.</figcaption></figure><figure><video controls playsinline preload="none" poster="assets/video/starlit-nikah.webp" width="540" height="960" aria-label="Starlit Nikah, video sample without sound"><source src="assets/video/starlit-nikah.mp4" type="video/mp4"></video><figcaption><b>Starlit Nikah</b>Lanterns, jasmine and a crescent moon. Pro.</figcaption></figure></div>
+<p class="hint" style="color:#EBD3CB">Sample names. These clips have no sound.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>One video tells the whole story</h2><p class="lede">Royal Palace runs for 47 seconds, from the first curtain to the last goodbye. These are six of its nine scenes.</p>
+<ol class="scenes"><li><img src="assets/img/scene-1.webp" alt="Opening scene from the Royal Palace video" loading="lazy" width="432" height="768"></li><li><img src="assets/img/scene-2.webp" alt="Couple scene from the Royal Palace video" loading="lazy" width="432" height="768"></li><li><img src="assets/img/scene-3.webp" alt="Families scene from the Royal Palace video" loading="lazy" width="432" height="768"></li><li><img src="assets/img/scene-4.webp" alt="Dates scene from the Royal Palace video" loading="lazy" width="432" height="768"></li><li><img src="assets/img/scene-5.webp" alt="Venue scene from the Royal Palace video" loading="lazy" width="432" height="768"></li><li><img src="assets/img/scene-6.webp" alt="Closing scene from the Royal Palace video" loading="lazy" width="432" height="768"></li></ol>
+<p class="events">Make one for the wedding, save the date, engagement, haldi, mehndi, sangeet or reception.</p>
+</div></section>
+
+<section class="make" style="padding-top:0"><div class="wrap">
+<img class="shot" src="assets/img/app-templates.webp" width="540" height="960" loading="lazy" alt="The Templates screen in the Invitely app, showing Haldi designs">
+<div><h2>From template to WhatsApp</h2>
+<ol class="steps"><li><h3>Pick a design</h3><p>Browse all 70 together, or filter by event and tradition.</p></li><li><h3>Fill in your details</h3><p>Names, families, functions, venue and photos. Your work is saved on your phone as you go.</p></li><li><h3>Preview, then share</h3><p>Watch it the way a guest will. Then send it from the share menu to any app you use.</p></li></ol></div>
+</div></section>
+
+<section class="guests"><div class="wrap">
+<h2>What your guests need</h2>
+<table class="t"><thead><tr><th scope="col">You send</th><th scope="col">Your guest needs</th><th scope="col">What they can do</th></tr></thead><tbody>
+<tr><th scope="row">Interactive card</th><td>A web browser. No app.</td><td>Open the card, see each function, get directions, add the date to a calendar and call to reply.</td></tr>
+<tr><th scope="row">Video</th><td>Any phone that plays video.</td><td>Watch it, save it and forward it.</td></tr>
+<tr><th scope="row">RSVP link</th><td>The Invitely app.</td><td>Reply yes, no or maybe and send the answer back to you. Guests without the app still get the event details in your message.</td></tr>
+</tbody></table></div></section>
+
+<section class="print"><div class="wrap">
+<h2>There’s a card for the next party too</h2><p class="lede">32 picture cards cover 15 kinds of event, from a first birthday to a new home.</p>
+<ul><li><img src="assets/img/confetti-pop.webp" alt="" loading="lazy" width="480" height="480">Birthday</li><li><img src="assets/img/little-star.webp" alt="" loading="lazy" width="480" height="480">Baby shower</li><li><img src="assets/img/cap-gown.webp" alt="" loading="lazy" width="480" height="480">Graduation</li><li><img src="assets/img/new-keys.webp" alt="" loading="lazy" width="480" height="480">Housewarming</li><li><img src="assets/img/marigold.webp" alt="" loading="lazy" width="480" height="480">Haldi</li><li><img src="assets/img/dino-party.webp" alt="" loading="lazy" width="480" height="480">Kids’ party</li></ul>
+</div></section>
+
+<section class="quiet"><div class="wrap"><h2>Your guest list stays on your phone</h2>
+<div><p>You don’t need an account. Your photos, names, events and guest replies are saved on your phone, not on our servers.</p><p>That also means we have no copy. If you lose the phone or delete the app, the work inside it is gone, so save your finished cards. <a href="privacy.html">Read the privacy policy</a>.</p></div></div></section>
+
+<section id="plans"><div class="wrap"><h2>Free covers a lot</h2>
+<div class="plans"><div class="plan"><h3>Free</h3><ul><li>All 30 interactive wedding cards</li><li>5 of the 8 video designs</li><li>16 of the 32 picture cards</li><li>Events and guest replies</li></ul><p>Free videos and picture cards carry a small “Made with Invitely” mark.</p></div>
+<div class="plan pro"><h3>Pro</h3><ul><li>Every video and picture card</li><li>No Invitely mark</li><li>Print-size picture cards</li></ul><p>You can fill in and preview a Pro design before paying. The app shows the price for your country.</p></div></div>
+</div></section>
+
+<section class="faq"><div class="wrap"><h2>Before you start</h2><div class="qa"><details><summary>Which languages can I use?</summary><div><p>Video wording comes in English and Bengali. Interactive cards come in English and Hinglish. You type the names, families and messages yourself.</p></div></details>
+<details><summary>Does an interactive card work without internet?</summary><div><p>Yes. The card is one file with your photos inside it, so it opens offline. Directions, calendar links and music links need a connection.</p></div></details>
+<details><summary>How many photos can I add?</summary><div><p>Up to 10 in an interactive card.</p></div></details>
+<details><summary>Can I change a card after I send it?</summary><div><p>You can edit it in the app at any time, but a copy you already sent will not change. Share the new version with your guests.</p></div></details>
+</div></div></section>
+<dialog aria-label="Interactive card preview"><div class="dbar"><span></span><button type="button">Close</button></div></dialog>
+</main>
+<footer><div class="wrap"><h2>Which card would your family open first?</h2><div class="act"><a class="btn light" href="#cards">Look through the cards</a><div data-stores><p class="soon">Coming soon to the App Store and Google Play.</p></div></div><div class="foot"><span>© 2026 Invitely</span><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="terms-and-conditions.html">Terms and conditions</a></div></div></footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
